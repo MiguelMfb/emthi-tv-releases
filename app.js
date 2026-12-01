@@ -1,4 +1,4 @@
-/* EMTHI TV — Interactive Website Controller */
+/* EMTHI TV — Interactive Landing Page */
 (() => {
   'use strict';
 
@@ -66,7 +66,7 @@
     reveals.forEach((el) => el.classList.add('visible'));
   }
 
-  /* ---------- 4. Mouse Spotlight Glow on Bento / Download Cards ---------- */
+  /* ---------- 4. Spotlight Hover Effect ---------- */
   document.querySelectorAll('.spotlight-card').forEach((card) => {
     card.addEventListener('pointermove', (e) => {
       const rect = card.getBoundingClientRect();
@@ -75,7 +75,7 @@
     });
   });
 
-  /* ---------- 5. Toast Helper & Copy Downloader Code ---------- */
+  /* ---------- 5. Copy Downloader Code ---------- */
   const toastEl = document.getElementById('toast');
   let toastTimer = null;
   const showToast = (msg) => {
@@ -91,7 +91,7 @@
       const code = btn.getAttribute('data-code') || '8116213';
       try {
         await navigator.clipboard.writeText(code);
-        showToast(`Código Downloader ${code} copiado al portapapeles`);
+        showToast(`Código ${code} copiado. Pégalo en Downloader`);
       } catch {
         const tmp = document.createElement('input');
         tmp.value = code;
@@ -99,12 +99,12 @@
         tmp.select();
         document.execCommand('copy');
         tmp.remove();
-        showToast(`Código Downloader ${code} copiado`);
+        showToast(`Código ${code} copiado`);
       }
     });
   });
 
-  /* ---------- 6. Interactive OLED Smart TV Showcase ---------- */
+  /* ---------- 6. Interactive TV Preview ---------- */
   const tvTabs = document.querySelectorAll('.tv-tab');
   const tvViews = document.querySelectorAll('.tv-view');
 
@@ -122,12 +122,11 @@
     });
   });
 
-  // Dynamic Home Showcase Data (simulates TMDB crossfade on card focus)
   const showcaseItems = [
     {
       type: 'EMTHI TV · PELÍCULA',
       rating: '★ 8.7',
-      meta: '2025 · 148 min · Ciencia ficción · Acción',
+      meta: '2025 · 2 h 28 min · Acción · Ciencia ficción',
       title: 'Horizonte Orbital',
       plot: 'Una expedición interplanetaria descubre una señal desconocida más allá de Júpiter que pondrá a prueba el destino de la humanidad.',
       bg: 'radial-gradient(circle at 75% 32%, rgba(22, 75, 255, 0.56), rgba(0, 191, 255, 0.22) 34%, #05070e 76%)',
@@ -137,31 +136,31 @@
       rating: '★ 9.1',
       meta: '2024 · 4 Temporadas · Drama · Aventura',
       title: 'Imperio Dorado',
-      plot: 'Dos dinastías enfrentadas por el control de una metrópoli futurista desatan una lucha silenciosa donde ninguna alianza es eterna.',
+      plot: 'Dos dinastías enfrentadas por el control de una ciudad futurista desatan una lucha silenciosa donde ninguna alianza es eterna.',
       bg: 'radial-gradient(circle at 75% 32%, rgba(255, 170, 0, 0.48), rgba(255, 211, 106, 0.18) 34%, #070503 76%)',
     },
     {
       type: 'EMTHI TV · PELÍCULA',
       rating: '★ 8.4',
-      meta: '2025 · 126 min · Suspenso · Tecnología',
+      meta: '2025 · 2 h 06 min · Suspenso · Acción',
       title: 'Código Abisal',
-      plot: 'En las profundidades del Pacífico, una estación autónoma despierta una inteligencia oculta que amenaza con apagar las redes globales.',
+      plot: 'En las profundidades del Pacífico, una estación submarina despierta un misterio oculto que amenaza a todo el planeta.',
       bg: 'radial-gradient(circle at 75% 32%, rgba(0, 191, 255, 0.50), rgba(22, 75, 255, 0.22) 36%, #030912 76%)',
     },
     {
       type: 'EMTHI TV · SERIE',
       rating: '★ 8.9',
-      meta: '2025 · 3 Temporadas · Cyberpunk · Acción',
+      meta: '2025 · 3 Temporadas · Acción · Ciencia ficción',
       title: 'Crónicas de Neón',
-      plot: 'Un ex piloto de carreras clandestinas recorre los distritos nocturnos para recuperar la memoria cifrada de su hermana desaparecida.',
+      plot: 'Un ex piloto de carreras clandestinas recorre los distritos nocturnos para rescatar a su hermana desaparecida.',
       bg: 'radial-gradient(circle at 75% 32%, rgba(99, 102, 241, 0.52), rgba(0, 191, 255, 0.20) 36%, #060412 76%)',
     },
     {
       type: 'EMTHI TV · PELÍCULA',
       rating: '★ 8.3',
-      meta: '2024 · 134 min · Acción · Épica',
+      meta: '2024 · 2 h 14 min · Acción · Aventura',
       title: 'Última Frontera',
-      plot: 'Cuando la tormenta solar aísla el último enclave del norte, un grupo de rescatistas emprende una misión imposible contra el reloj.',
+      plot: 'Cuando una tormenta aísla el último enclave del norte, un equipo de rescate emprende una misión imposible contra el reloj.',
       bg: 'radial-gradient(circle at 75% 32%, rgba(239, 68, 68, 0.45), rgba(255, 170, 0, 0.18) 34%, #0c0406 76%)',
     },
   ];
@@ -192,7 +191,7 @@
     btn.addEventListener('mouseenter', () => selectShowcase(idx));
   });
 
-  // Interactive Multi-Screen Audio Toggle
+  // Multi-Screen Audio Switch
   const setMultiAudio = (slot) => {
     const s0 = document.getElementById('multiSlot0');
     const s1 = document.getElementById('multiSlot1');
@@ -214,7 +213,7 @@
   document.getElementById('dockAudio0')?.addEventListener('click', () => setMultiAudio(0));
   document.getElementById('dockAudio1')?.addEventListener('click', () => setMultiAudio(1));
 
-  // Interactive Icon-Only Player Caption
+  // Player Icon Caption
   const playerCaption = document.getElementById('playerCaption');
   document.querySelectorAll('#tvView-player .icon-circle[data-caption]').forEach((btn) => {
     const updateCap = () => {
@@ -225,7 +224,7 @@
     btn.addEventListener('click', updateCap);
   });
 
-  /* ---------- 7. Live Sync with version.json on GitHub ---------- */
+  /* ---------- 7. Keep Download Links & Version Always Up-To-Date ---------- */
   const formatMb = (bytes) => {
     const n = Number(bytes);
     if (!Number.isFinite(n) || n <= 0) return '';
@@ -237,11 +236,7 @@
     .then((data) => {
       if (!data || !data.version) return;
       const ver = `v${data.version}`;
-      const code = data.versionCode ? ` (código ${data.versionCode})` : '';
-
       document.querySelectorAll('[data-version-short]').forEach((el) => (el.textContent = ver));
-      document.querySelectorAll('[data-version-badge]').forEach((el) => (el.textContent = `VERSIÓN ${data.version}`));
-      document.querySelectorAll('[data-version-label]').forEach((el) => (el.textContent = `${ver}${code}`));
 
       const v7 = data.apks?.['armeabi-v7a'];
       const v8 = data.apks?.['arm64-v8a'];
@@ -250,21 +245,15 @@
         if (a) a.href = v7.downloadUrl;
         const s = document.getElementById('sizeV7');
         if (s && v7.sizeBytes) s.textContent = formatMb(v7.sizeBytes);
-        const h = document.getElementById('shaV7');
-        if (h && v7.sha256) h.textContent = v7.sha256;
       }
       if (v8?.downloadUrl) {
         const a = document.getElementById('linkV8');
         if (a) a.href = v8.downloadUrl;
         const s = document.getElementById('sizeV8');
         if (s && v8.sizeBytes) s.textContent = formatMb(v8.sizeBytes);
-        const h = document.getElementById('shaV8');
-        if (h && v8.sha256) h.textContent = v8.sha256;
       }
     })
-    .catch(() => {
-      // Static verified fallback values already rendered in HTML
-    });
+    .catch(() => {});
 
   const yearEl = document.getElementById('yearNow');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
