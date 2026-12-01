@@ -1,21 +1,21 @@
 {
+  "sizeBytes": 40884142,
+  "sha256": "b2054aa58819e80292a90a40819cb3bf4bf78430ff0b4a7af1b21b70b694ee1e",
+  "version": "0.3.0",
+  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-armeabi-v7a.apk",
+  "packageName": "com.xupertv.plus.tv",
+  "versionCode": 9,
+  "notes": "EMTHI TV v0.3.0: Identidad visual OLED/Azul Electrico/Dorado, splash 16:9 automatico con sonido, Home cinematografico TMDB, reproductor 100% con iconos nativos (siguiente episodio y capitulo al azar) y actualizaciones in-app.",
   "apks": {
     "arm64-v8a": {
       "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-arm64-v8a.apk",
-      "sizeBytes": 42663795,
-      "sha256": "c4742c1a1bb740562e3ac9e886eeec7e5d7978fca5e76000f86da5bdd2dd2b14"
+      "sizeBytes": 42662359,
+      "sha256": "763d59ba85330fad33c0cb37a3cc4aeb1804f9e7fee31c32d38da68fa41482a3"
     },
     "armeabi-v7a": {
       "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-armeabi-v7a.apk",
-      "sizeBytes": 40885578,
-      "sha256": "d00631dbf24022bc140a115fc840988dbd3d32e01ad3dc486cbc08f1b5c3f8e3"
+      "sizeBytes": 40884142,
+      "sha256": "b2054aa58819e80292a90a40819cb3bf4bf78430ff0b4a7af1b21b70b694ee1e"
     }
-  },
-  "packageName": "com.xupertv.plus.tv",
-  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-armeabi-v7a.apk",
-  "notes": "EMTHI TV v0.3.0: Identidad visual OLED/Azul Electrico/Dorado, splash 16:9 automatico con sonido, Home cinematografico TMDB, reproductor 100% con iconos nativos (siguiente episodio y capitulo al azar) y actualizaciones in-app.",
-  "sha256": "d00631dbf24022bc140a115fc840988dbd3d32e01ad3dc486cbc08f1b5c3f8e3",
-  "version": "0.3.0",
-  "sizeBytes": 40885578,
-  "versionCode": 9
+  }
 }
