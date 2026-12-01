@@ -4,9 +4,10 @@
 
   const MANIFEST_URL = 'https://raw.githubusercontent.com/MiguelMfb/emthi-tv-releases/main/version.json';
 
-  /* ---------- 1. Scroll Progress & Navbar Glass ---------- */
+  /* ---------- 1. Scroll Progress, Navbar Glass & Mobile Sticky Bar ---------- */
   const scrollProgress = document.getElementById('scrollProgress');
   const navbar = document.getElementById('navbar');
+  const mobileStickyBar = document.getElementById('mobileStickyBar');
   const navLinks = Array.from(document.querySelectorAll('.nav-link'));
   const sections = navLinks
     .map((a) => document.querySelector(a.getAttribute('href')))
@@ -18,6 +19,7 @@
     const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
     if (scrollProgress) scrollProgress.style.width = `${pct}%`;
     if (navbar) navbar.classList.toggle('scrolled', scrollTop > 20);
+    if (mobileStickyBar) mobileStickyBar.classList.toggle('visible', scrollTop > 420);
 
     let activeId = 'inicio';
     for (const sec of sections) {
@@ -31,19 +33,31 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- 2. Mobile Menu ---------- */
+  /* ---------- 2. Mobile Menu (Animated X + Outside Click / Escape) ---------- */
   const menuToggle = document.getElementById('menuToggle');
   const mobileMenu = document.getElementById('mobileMenu');
+  const setMenuOpen = (open) => {
+    if (!menuToggle || !mobileMenu) return;
+    mobileMenu.classList.toggle('open', open);
+    menuToggle.classList.toggle('open', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  };
   if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener('click', () => {
-      const open = mobileMenu.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setMenuOpen(!mobileMenu.classList.contains('open'));
     });
     mobileMenu.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-      });
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+    document.addEventListener('click', (e) => {
+      if (mobileMenu.classList.contains('open') && navbar && !navbar.contains(e.target)) {
+        setMenuOpen(false);
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenuOpen(false);
     });
   }
 
