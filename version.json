@@ -1,21 +1,24 @@
 {
-  "sizeBytes": 40884142,
-  "sha256": "b2054aa58819e80292a90a40819cb3bf4bf78430ff0b4a7af1b21b70b694ee1e",
-  "version": "0.3.0",
-  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-armeabi-v7a.apk",
+  "sha256": "30ee812d0a726ebeea232e738c6f57e2639895df36f8db17d61d11aa850d6eef",
+  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.1/EMTHI-TV-0.3.1-armeabi-v7a.apk",
+  "versionCode": 10,
+  "sizeBytes": 40886086,
+  "mandatoryAfterEpochMs": 1796701354232,
   "packageName": "com.xupertv.plus.tv",
-  "versionCode": 9,
-  "notes": "EMTHI TV v0.3.0: Identidad visual OLED/Azul Electrico/Dorado, splash 16:9 automatico con sonido, Home cinematografico TMDB, reproductor 100% con iconos nativos (siguiente episodio y capitulo al azar) y actualizaciones in-app.",
   "apks": {
-    "arm64-v8a": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-arm64-v8a.apk",
-      "sizeBytes": 42662359,
-      "sha256": "763d59ba85330fad33c0cb37a3cc4aeb1804f9e7fee31c32d38da68fa41482a3"
-    },
     "armeabi-v7a": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.0/EMTHI-TV-0.3.0-armeabi-v7a.apk",
-      "sizeBytes": 40884142,
-      "sha256": "b2054aa58819e80292a90a40819cb3bf4bf78430ff0b4a7af1b21b70b694ee1e"
+      "sizeBytes": 40886086,
+      "sha256": "30ee812d0a726ebeea232e738c6f57e2639895df36f8db17d61d11aa850d6eef",
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.1/EMTHI-TV-0.3.1-armeabi-v7a.apk"
+    },
+    "arm64-v8a": {
+      "sizeBytes": 42664303,
+      "sha256": "2af13b4d543aaa096b5eceee15d3197c1f983cd2979916e2f78c42dbd35421a8",
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.3.1/EMTHI-TV-0.3.1-arm64-v8a.apk"
     }
-  }
+  },
+  "mandatory": false,
+  "version": "0.3.1",
+  "optionalDays": 7,
+  "notes": "Novedades v0.3.1 (actualizacion opcional por 7 dias): activa o desactiva el modo aleatorio en tus series y usa el boton directo de capitulo al azar, pantalla Series al azar corregida (funciona con o sin Mi lista) y series repetidas por anio (Los Simpson, South Park, etc.) agrupadas en una sola ficha con todas sus temporadas."
 }
