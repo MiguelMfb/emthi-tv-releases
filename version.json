@@ -1,30 +1,30 @@
 {
   "packageName": "com.xupertv.plus.tv",
-  "version": "0.4.4",
-  "versionCode": 15,
-  "mandatory": true,
-  "optionalDays": 0,
-  "publishedAtEpochMs": 1796225544015,
-  "mandatoryAfterEpochMs": 1796225544015,
-  "notes": "Actualización obligatoria: corrige el protocolo del portal (portal200001) para mantener el acceso al catálogo y la reproducción en todos los dispositivos.",
-  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.4/EMTHI-TV-0.4.4-armeabi-v7a.apk",
-  "sha256": "ec38a429299e276839537e6ee2beab67775790c1c34163acef09f98fc6eca9c1",
-  "sizeBytes": 41000634,
+  "version": "0.4.5",
+  "versionCode": 16,
+  "mandatory": false,
+  "optionalDays": 7,
+  "publishedAtEpochMs": 1796343438841,
+  "mandatoryAfterEpochMs": 1796948238841,
+  "notes": "Catálogo completo de películas y series con paginación infinita en TV y móvil, y actualización in-app reparada usando PackageInstaller nativo (actualiza sin desinstalar y sin conflictos con gestores de archivos).",
+  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.5/EMTHI-TV-0.4.5-armeabi-v7a.apk",
+  "sha256": "c1711f0c0854f5c94871fdd2c7a94e8a68224d087237528270501c2ddc690f98",
+  "sizeBytes": 41008506,
   "apks": {
     "armeabi-v7a": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.4/EMTHI-TV-0.4.4-armeabi-v7a.apk",
-      "sha256": "ec38a429299e276839537e6ee2beab67775790c1c34163acef09f98fc6eca9c1",
-      "sizeBytes": 41000634
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.5/EMTHI-TV-0.4.5-armeabi-v7a.apk",
+      "sha256": "c1711f0c0854f5c94871fdd2c7a94e8a68224d087237528270501c2ddc690f98",
+      "sizeBytes": 41008506
     },
     "arm64-v8a": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.4/EMTHI-TV-0.4.4-arm64-v8a.apk",
-      "sha256": "4f32e202a4412102774be7f82f182937a4920fbccd3b8e4992f27e54bb4fbd7c",
-      "sizeBytes": 42778847
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.5/EMTHI-TV-0.4.5-arm64-v8a.apk",
+      "sha256": "50b2ba30246c946991de012cd591e837639b102250a29102b4169892c0ae0f89",
+      "sizeBytes": 42786719
     },
     "x86_64": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.4/EMTHI-TV-0.4.4-x86_64.apk",
-      "sha256": "b0078f880a86252c8d5bb99ca7668fbd8bbf15db69e8b6bc802f656cf57ecfc9",
-      "sizeBytes": 45278341
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.5/EMTHI-TV-0.4.5-x86_64.apk",
+      "sha256": "0e370045dd42bb12a4b719d0c5096d03404a210f71507f6f510a6b556e1c0b64",
+      "sizeBytes": 45286213
     }
   }
 }
