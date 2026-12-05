@@ -1,30 +1,30 @@
 {
   "packageName": "com.xupertv.plus.tv",
-  "version": "0.4.6",
-  "versionCode": 17,
+  "version": "0.4.7",
+  "versionCode": 18,
   "mandatory": true,
   "optionalDays": 0,
-  "publishedAtEpochMs": 1796440202287,
-  "mandatoryAfterEpochMs": 1796440330268,
-  "notes": "Carga instantánea de series: precarga silenciosa del siguiente capítulo 1 minuto antes de terminar (y selección aleatoria a mitad de capítulo en modo Al azar), más transición fluida a los 10 segundos donde el capítulo actual se encoge en esquina PiP con su audio mientras el siguiente se agranda y empieza sin audio.",
-  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.6/EMTHI-TV-0.4.6-armeabi-v7a.apk",
-  "sha256": "b5abb0fc5a47224f7a57c2a5ec844bc881d723828ad5095f34376686eaad1531",
-  "sizeBytes": 41020914,
+  "publishedAtEpochMs": 1796442205423,
+  "mandatoryAfterEpochMs": 1796442205423,
+  "notes": "Actualización obligatoria: corrige el congelamiento en bucle del video al pasar al siguiente capítulo en Android TV (evita conflicto de doble decodificador hardware y protege la superficie de video durante la transición PiP de 10 segundos).",
+  "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.7/EMTHI-TV-0.4.7-armeabi-v7a.apk",
+  "sha256": "92b4fb8db327a80a42ca08a1161e73a045452666a00cf92d36efdf000c6951e8",
+  "sizeBytes": 41021122,
   "apks": {
     "armeabi-v7a": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.6/EMTHI-TV-0.4.6-armeabi-v7a.apk",
-      "sha256": "b5abb0fc5a47224f7a57c2a5ec844bc881d723828ad5095f34376686eaad1531",
-      "sizeBytes": 41020914
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.7/EMTHI-TV-0.4.7-armeabi-v7a.apk",
+      "sha256": "92b4fb8db327a80a42ca08a1161e73a045452666a00cf92d36efdf000c6951e8",
+      "sizeBytes": 41021122
     },
     "arm64-v8a": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.6/EMTHI-TV-0.4.6-arm64-v8a.apk",
-      "sha256": "891f80926b4eae9c1b5ed7973360860673e88a77690d245b18f73f16071095dd",
-      "sizeBytes": 42799095
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.7/EMTHI-TV-0.4.7-arm64-v8a.apk",
+      "sha256": "117e0e6b3584edde03252daae53d92ba73435003082414da5f907b1f4f9a8485",
+      "sizeBytes": 42799303
     },
     "x86_64": {
-      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.6/EMTHI-TV-0.4.6-x86_64.apk",
-      "sha256": "2bba4717fe98f7611b2a41a4ac3ddaa3c54e396a168538f00efdfd10598ba707",
-      "sizeBytes": 45298593
+      "downloadUrl": "https://github.com/MiguelMfb/emthi-tv-releases/releases/download/v0.4.7/EMTHI-TV-0.4.7-x86_64.apk",
+      "sha256": "21a118c4494a183f1e2f7c5e5150b8161f9ed0ecd50e4b7fb62fb9479dda9a27",
+      "sizeBytes": 45298801
     }
   }
 }
